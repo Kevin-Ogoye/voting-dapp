@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Election Voting DApp</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🗳️ Election Voting System</h1>
+
+    <button class="connect-btn" onclick="connectWallet()">
+        Connect Wallet
+    </button>
+
+    <p id="walletAddress">Not connected</p>
+
+    <h2>Candidates</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Candidate A</h3>
+            <button onclick="vote(1)">Vote</button>
+        </div>
+
+        <div class="card">
+            <h3>Candidate B</h3>
+            <button onclick="vote(2)">Vote</button>
+        </div>
+
+        <div class="card">
+            <h3>Candidate C</h3>
+            <button onclick="vote(3)">Vote</button>
+        </div>
+
+    </div>
+
+    <h2>Results</h2>
+
+    <button onclick="loadResults()">Refresh Results</button>
+
+    <div class="results">
+        <p>Candidate A: <span id="a">0</span></p>
+        <p>Candidate B: <span id="b">0</span></p>
+        <p>Candidate C: <span id="c">0</span></p>
+    </div>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/ethers@6.13.0/dist/ethers.umd.min.js"></script>
+<script src="abi.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
